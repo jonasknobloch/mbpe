@@ -93,6 +93,10 @@ go.jknobloc.com/x/dataset v0.0.0-20260424095002-12f15fdd8c04 h1:vPmulcQEwluqrIfm
 go.jknobloc.com/x/dataset v0.0.0-20260424095002-12f15fdd8c04/go.mod h1:UZypBoGqi23LRt29l2z9NtVD2pKBHd4unV/sztHRz4o=
 go.jknobloc.com/x/shelf v0.0.0-20260519111645-306baa3f2a00 h1:wf1MCh+A9icxS98XUSMv1igLxI4k2OrrM0DpodQZfWY=
 go.jknobloc.com/x/shelf v0.0.0-20260519111645-306baa3f2a00/go.mod h1:j+bN57GbQXhfjqGJ0KEeGjGsJ3QpOy9FriNBigqT5xQ=
+go.jknobloc.com/x/shelf v0.0.0-20261222222348-7e265e1d5555 h1:Es0gCNhh3kfdS1ywjs4BrNz6X5+lENrgAj+Myv60VCw=
+go.jknobloc.com/x/shelf v0.0.0-20261222222348-7e265e1d5555/go.mod h1:j+bN57GbQXhfjqGJ0KEeGjGsJ3QpOy9FriNBigqT5xQ=
+go.jknobloc.com/x/shelf v0.0.0-20261222224646-356b698eb921 h1:/QQpP8xSGl7oZRS3XjZD64aP7hOd0WQErTCewyCfmik=
+go.jknobloc.com/x/shelf v0.0.0-20261222224646-356b698eb921/go.mod h1:j+bN57GbQXhfjqGJ0KEeGjGsJ3QpOy9FriNBigqT5xQ=
 go.jknobloc.com/x/tui v0.0.0-20260424095002-12f15fdd8c04 h1:ry/wi9v24wk6JFfIBaTQ7X29bCccGs5tKBtDF3NvGmc=
 go.jknobloc.com/x/tui v0.0.0-20260424095002-12f15fdd8c04/go.mod h1:kblmBsWO7WlRCo4sWpstaVV9ukNfYP3PeAPFhcoJvKA=
 go.opentelemetry.io/auto/sdk v1.2.1 h1:jXsnJ4Lmnqd11kwkBV2LgLoFMZKizbCi5fNZ/ipaZ64=

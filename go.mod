@@ -7,7 +7,7 @@ retract v0.1.0
 require (
 	github.com/dlclark/regexp2 v1.11.5
 	go.jknobloc.com/x/dataset v0.0.0-20260424095002-12f15fdd8c04
-	go.jknobloc.com/x/shelf v0.0.0-20260519111645-306baa3f2a00
+	go.jknobloc.com/x/shelf v0.0.0-20261222224646-356b698eb921
 	go.jknobloc.com/x/tui v0.0.0-20260424095002-12f15fdd8c04
 	golang.org/x/exp v0.0.0-20260112195511-716be5621a96
 	golang.org/x/image v0.37.0
